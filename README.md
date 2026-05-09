@@ -546,5 +546,6 @@ Final output: one optimized professional LinkedIn profile photo based on the bes
  - [Matthew Berman](https://www.youtube.com/@matthew_berman)
  - [Sabrina Ramonov](https://www.youtube.com/@sabrina_ramonov)
  - [AI Master](https://www.youtube.com/@iamAImaster)
+ - [Nate Herk - Claude focused](https://www.youtube.com/@nateherk)
 
 [⬆️ Back to top](#toc)
